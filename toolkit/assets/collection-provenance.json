@@ -1,0 +1,1178 @@
+{
+  "R001": {
+    "hosts": [
+      "api.congress.gov"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "Congress.gov"
+  },
+  "R001-text": {
+    "hosts": [
+      "api.congress.gov"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "Congress.gov"
+  },
+  "R002": {
+    "hosts": [
+      "api.govinfo.gov",
+      "www.govinfo.gov"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "GovInfo"
+  },
+  "R002-pdf": {
+    "hosts": [
+      "www.govinfo.gov"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "GovInfo"
+  },
+  "R003": {
+    "hosts": [
+      "www.govinfo.gov"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "GovInfo Congressional Bills guide"
+  },
+  "R004": {
+    "hosts": [
+      "docs.house.gov"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "House Document Repository"
+  },
+  "R005": {
+    "hosts": [
+      "clerk.house.gov"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "House Clerk Roll Call Votes"
+  },
+  "R006": {
+    "hosts": [
+      "www.senate.gov"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "Senate Roll Call Votes"
+  },
+  "R007": {
+    "hosts": [
+      "uscode.house.gov"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "US Code from the Office of the Law Revision Counsel"
+  },
+  "R008": {
+    "hosts": [
+      "public-inspection.federalregister.gov",
+      "www.federalregister.gov"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "Federal Register"
+  },
+  "R009": {
+    "hosts": [
+      "www.ecfr.gov"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "Electronic Code of Federal Regulations"
+  },
+  "R010": {
+    "hosts": [
+      "www.cbo.gov"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "Congressional Budget Office cost estimates"
+  },
+  "R011": {
+    "hosts": [
+      "api.open.fec.gov"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "Federal Election Commission (FEC) campaign finance"
+  },
+  "R012": {
+    "hosts": [
+      "api.open.fec.gov"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "FEC individual contributions"
+  },
+  "R013": {
+    "hosts": [
+      "api.open.fec.gov"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "FEC independent expenditures"
+  },
+  "R014": {
+    "hosts": [
+      "lda.gov"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "Lobbying Disclosure Act (LDA) reports"
+  },
+  "R015": {
+    "hosts": [
+      "disclosures-clerk.house.gov"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "House Clerk Public Disclosure"
+  },
+  "R016": {
+    "hosts": [],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "Senate Electronic Financial Disclosure"
+  },
+  "R017": {
+    "hosts": [
+      "www.fara.gov"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "DOJ Foreign Agents Registration Act (FARA)"
+  },
+  "R018": {
+    "hosts": [
+      "www.ocpf.us"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "OCPF Data Center"
+  },
+  "R019": {
+    "hosts": [
+      "publicreporting.elections.ny.gov"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "New York State Board of Elections Public Reporting"
+  },
+  "R020": {
+    "hosts": [
+      "api.usaspending.gov"
+    ],
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "publisher": "USAspending federal government awards"
+  },
+  "R021": {
+    "hosts": [
+      "data.sec.gov",
+      "www.sec.gov"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "SEC EDGAR"
+  },
+  "R021-facts": {
+    "hosts": [
+      "data.sec.gov"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "SEC EDGAR"
+  },
+  "R022": {
+    "hosts": [],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "FINRA Data"
+  },
+  "R023": {
+    "hosts": [],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "Investor.gov professional background search"
+  },
+  "R024": {
+    "hosts": [
+      "api.gleif.org"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "Global Legal Entity Identifier Foundation"
+  },
+  "R024-id": {
+    "hosts": [
+      "api.gleif.org"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "Global Legal Entity Identifier Foundation"
+  },
+  "R025": {
+    "hosts": [
+      "api.company-information.service.gov.uk"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "Companies House"
+  },
+  "R026": {
+    "hosts": [
+      "api.opencorporates.com"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "OpenCorporates"
+  },
+  "R027": {
+    "hosts": [
+      "www.hkexnews.hk"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "HKEXnews"
+  },
+  "R028": {
+    "hosts": [
+      "www.ic.gc.ca"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "Corporations Canada"
+  },
+  "R029": {
+    "hosts": [
+      "projects.propublica.org"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "ProPublica Nonprofit Explorer"
+  },
+  "R030": {
+    "hosts": [
+      "api.sam.gov"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "SAM.gov"
+  },
+  "R031": {
+    "hosts": [],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "PACER"
+  },
+  "R032": {
+    "hosts": [
+      "www.supremecourt.gov"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "Supreme Court opinions"
+  },
+  "R033": {
+    "hosts": [
+      "www.fjc.gov"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "Federal Judicial Center judges directory"
+  },
+  "R034": {
+    "hosts": [
+      "www.ftc.gov"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "FTC Cases and Proceedings"
+  },
+  "R035": {
+    "hosts": [
+      "www.sec.gov"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "SEC Litigation Releases"
+  },
+  "R036": {
+    "hosts": [],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "Cornell Legal Information Institute"
+  },
+  "R037": {
+    "hosts": [
+      "www.echr.coe.int"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "HUDOC European Court of Human Rights"
+  },
+  "R038": {
+    "hosts": [
+      "curia.europa.eu"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "Court of Justice of the European Union"
+  },
+  "R039": {
+    "hosts": [
+      "www.hcourt.gov.au"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "High Court of Australia"
+  },
+  "R040": {
+    "hosts": [],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "Justia"
+  },
+  "R041": {
+    "hosts": [
+      "api.worldbank.org"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "World Bank Open Data"
+  },
+  "R042": {
+    "hosts": [
+      "www.imf.org"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "IMF Data"
+  },
+  "R043": {
+    "hosts": [],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "UN Comtrade"
+  },
+  "R044": {
+    "hosts": [
+      "www.wto.org"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "WTO trade statistics"
+  },
+  "R045": {
+    "hosts": [
+      "www.oecd.org"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "OECD Data"
+  },
+  "R046": {
+    "hosts": [
+      "ec.europa.eu"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "Eurostat"
+  },
+  "R047": {
+    "hosts": [
+      "fred.stlouisfed.org"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "Federal Reserve Economic Data"
+  },
+  "R048": {
+    "hosts": [
+      "api.bls.gov"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "Bureau of Labor Statistics"
+  },
+  "R049": {
+    "hosts": [
+      "www.bea.gov"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "Bureau of Economic Analysis"
+  },
+  "R050": {
+    "hosts": [
+      "api.census.gov"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "Census data explorer"
+  },
+  "R051": {
+    "hosts": [
+      "research.un.org"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "UN documents research guide"
+  },
+  "R052": {
+    "hosts": [
+      "treaties.un.org"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "United Nations Treaty Collection"
+  },
+  "R053": {
+    "hosts": [
+      "eur-lex.europa.eu"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "EUR-Lex"
+  },
+  "R054": {
+    "hosts": [
+      "transparency-register.europa.eu"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "EU Transparency Register"
+  },
+  "R055": {
+    "hosts": [
+      "bills-api.parliament.uk"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "UK Parliament Bills"
+  },
+  "R056": {
+    "hosts": [
+      "search.electoralcommission.org.uk"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "UK Electoral Commission registers"
+  },
+  "R057": {
+    "hosts": [
+      "www.parl.ca"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "Parliament of Canada LEGISinfo"
+  },
+  "R058": {
+    "hosts": [
+      "www.idea.int"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "International IDEA Data and Tools"
+  },
+  "R059": {
+    "hosts": [
+      "sanctionslistservice.ofac.treas.gov",
+      "sanctionssearch.ofac.treas.gov"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "OFAC Sanctions List Search"
+  },
+  "R060": {
+    "hosts": [
+      "main.un.org"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "UN Security Council Consolidated List"
+  },
+  "R061": {
+    "hosts": [],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "ACLED"
+  },
+  "R062": {
+    "hosts": [
+      "ucdp.uu.se"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "Uppsala Conflict Data Program"
+  },
+  "R063": {
+    "hosts": [
+      "api.reliefweb.int"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "ReliefWeb"
+  },
+  "R064": {
+    "hosts": [
+      "www.unhcr.org"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "UNHCR Refugee Data Finder"
+  },
+  "R065": {
+    "hosts": [
+      "www.sipri.org"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "SIPRI Arms Transfers Database"
+  },
+  "R066": {
+    "hosts": [
+      "www.iaea.org"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "International Atomic Energy Agency news"
+  },
+  "R067": {
+    "hosts": [
+      "earthexplorer.usgs.gov"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "USGS EarthExplorer"
+  },
+  "R068": {
+    "hosts": [],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "OpenStreetMap"
+  },
+  "R069": {
+    "hosts": [
+      "www.ncei.noaa.gov"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "NOAA National Centers for Environmental Information"
+  },
+  "R070": {
+    "hosts": [
+      "earthobservatory.nasa.gov"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "NASA Earth Observatory"
+  },
+  "R071": {
+    "hosts": [
+      "api.crossref.org"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "Crossref Metadata Search"
+  },
+  "R072": {
+    "hosts": [
+      "api.openalex.org"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "OpenAlex"
+  },
+  "R073": {
+    "hosts": [
+      "eutils.ncbi.nlm.nih.gov"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "PubMed"
+  },
+  "R073-record": {
+    "hosts": [
+      "eutils.ncbi.nlm.nih.gov"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "PubMed"
+  },
+  "R074": {
+    "hosts": [
+      "clinicaltrials.gov"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "ClinicalTrials.gov"
+  },
+  "R074-id": {
+    "hosts": [
+      "clinicaltrials.gov"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "ClinicalTrials.gov"
+  },
+  "R075": {
+    "hosts": [
+      "export.arxiv.org"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "arXiv"
+  },
+  "R076": {
+    "hosts": [
+      "www.uspto.gov"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "USPTO Patent Public Search"
+  },
+  "R077": {
+    "hosts": [
+      "www.wipo.int"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "WIPO PATENTSCOPE"
+  },
+  "R078": {
+    "hosts": [
+      "nvlpubs.nist.gov",
+      "www.nist.gov"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "NIST Publications"
+  },
+  "R079": {
+    "hosts": [
+      "www.rfc-editor.org"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "RFC Editor"
+  },
+  "R080": {
+    "hosts": [
+      "api.github.com"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "GitHub public repositories"
+  },
+  "R081": {
+    "hosts": [
+      "www.loc.gov"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "Library of Congress"
+  },
+  "R082": {
+    "hosts": [
+      "catalog.archives.gov",
+      "www.archives.gov"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "National Archives US government records"
+  },
+  "R083": {
+    "hosts": [
+      "archive.org"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "Internet Archive Wayback Machine"
+  },
+  "R084": {
+    "hosts": [
+      "www.foia.gov"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "FOIA.gov"
+  },
+  "R085": {
+    "hosts": [
+      "api.europeana.eu",
+      "www.europeana.eu"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "Europeana"
+  },
+  "R086": {
+    "hosts": [],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "X advanced search guide"
+  },
+  "R087": {
+    "hosts": [],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "Reddit Search"
+  },
+  "R088": {
+    "hosts": [],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "Bluesky search guide"
+  },
+  "R089": {
+    "hosts": [],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "YouTube search filters guide"
+  },
+  "R090": {
+    "hosts": [],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "Google Ads Transparency Center"
+  },
+  "R091": {
+    "hosts": [],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "Reuters Fact Check"
+  },
+  "R092": {
+    "hosts": [],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "AFP Fact Check"
+  },
+  "R093": {
+    "hosts": [],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "FactCheck.org"
+  },
+  "R094": {
+    "hosts": [],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "Bellingcat"
+  },
+  "R095": {
+    "hosts": [],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "International Consortium of Investigative Journalists"
+  },
+  "R096": {
+    "hosts": [],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "Organized Crime and Corruption Reporting Project"
+  },
+  "R097": {
+    "hosts": [],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "ProPublica"
+  },
+  "R098": {
+    "hosts": [],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "GDELT Project"
+  },
+  "R099": {
+    "hosts": [],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "Content Authenticity Initiative"
+  },
+  "R100": {
+    "hosts": [],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "Verification Handbook"
+  },
+  "R101": {
+    "hosts": [
+      "www.courtlistener.com"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "CourtListener"
+  },
+  "R102": {
+    "hosts": [
+      "api.opencorporates.com"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "OpenCorporates"
+  },
+  "R103": {
+    "hosts": [
+      "api.gleif.org"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "GLEIF"
+  },
+  "R104": {
+    "hosts": [],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "Open Ownership Register"
+  },
+  "R105": {
+    "hosts": [
+      "archive.org"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "Internet Archive CDX index"
+  },
+  "R106": {
+    "hosts": [
+      "index.commoncrawl.org"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "Common Crawl"
+  },
+  "R107": {
+    "hosts": [],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "ExifTool"
+  },
+  "R108": {
+    "hosts": [],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "Tesseract"
+  },
+  "R109": {
+    "hosts": [],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "FFmpeg"
+  },
+  "R110": {
+    "hosts": [],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "C2PA"
+  },
+  "R111": {
+    "hosts": [],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "Apache Tika"
+  },
+  "R112": {
+    "hosts": [],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "QGIS"
+  },
+  "R113": {
+    "hosts": [
+      "browser.dataspace.copernicus.eu"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "Copernicus Browser"
+  },
+  "R114": {
+    "hosts": [
+      "www.usgs.gov"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "USGS Landsat"
+  },
+  "R115": {
+    "hosts": [],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "ICANN Lookup"
+  },
+  "R116": {
+    "hosts": [],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "Certificate Transparency"
+  },
+  "R117": {
+    "hosts": [
+      "services.nvd.nist.gov"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "NIST National Vulnerability Database"
+  },
+  "R118": {
+    "hosts": [
+      "raw.githubusercontent.com"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "CISA Known Exploited Vulnerabilities"
+  },
+  "R119": {
+    "hosts": [
+      "api.usaspending.gov"
+    ],
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "publisher": "USAspending"
+  },
+  "R120": {
+    "hosts": [
+      "api.regulations.gov"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "Regulations.gov"
+  },
+  "R121": {
+    "hosts": [
+      "www.cia.gov"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "CIA (Central Intelligence Agency) FOIA Reading Room and historical publications"
+  },
+  "R122": {
+    "hosts": [
+      "a.4cdn.org"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "4chan public thread"
+  },
+  "R123": {
+    "hosts": [
+      "mastodon.social"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "Mastodon public status history"
+  },
+  "R124": {
+    "hosts": [
+      "public.api.bsky.app"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "Bluesky public thread"
+  },
+  "R130": {
+    "hosts": [
+      "hn.algolia.com"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "Hacker News"
+  },
+  "R130-comments": {
+    "hosts": [
+      "hn.algolia.com"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "Hacker News"
+  },
+  "R130-item": {
+    "hosts": [
+      "hacker-news.firebaseio.com"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "Hacker News"
+  },
+  "R130-thread": {
+    "hosts": [
+      "hn.algolia.com"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "Hacker News"
+  },
+  "R131": {
+    "hosts": [
+      "public.api.bsky.app"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "Bluesky public search and quotes"
+  },
+  "R131-post": {
+    "hosts": [
+      "public.api.bsky.app"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "Bluesky public search and quotes"
+  },
+  "R131-quotes": {
+    "hosts": [
+      "public.api.bsky.app"
+    ],
+    "methods": [
+      "GET"
+    ],
+    "publisher": "Bluesky public search and quotes"
+  }
+}

@@ -1,0 +1,10 @@
+area,latitude,longitude,vendor,count,source,date
+North Bay,44.86,-34.64,Horizon Demo,14,https://example.org/fictional-register,2025-03-01
+North Bay,44.86,-34.64,Beacon Demo,6,https://example.org/fictional-register,2025-03-01
+Upper Park,44.84,-34.44,Beacon Demo,0,https://example.org/fictional-register,2025-03-01
+Old Ferry,44.74,-34.78,Horizon Demo,7,https://example.org/fictional-register,2025-03-01
+Library Hill,44.76,-34.56,Horizon Demo,3,https://example.org/fictional-register,2025-03-01
+Library Hill,44.76,-34.56,Beacon Demo,,https://example.org/fictional-register,2025-03-01
+East Market,44.78,-34.34,Beacon Demo,8,https://example.org/fictional-register,2025-03-01
+Clay Works,44.62,-34.71,Beacon Demo,,https://example.org/fictional-register,2025-03-01
+South Port,44.61,-34.46,Horizon Demo,5,https://example.org/fictional-register,2025-03-01

@@ -1,0 +1,132 @@
+id,name,mode,url,note,test_status,test_date
+R001,Congress.gov,api_conditional,https://www.congress.gov/,Exact US bill metadata,live_smoke_pass,2026-12-30
+R002,GovInfo,api_conditional,https://www.govinfo.gov/,Exact government publication metadata,live_smoke_pass,2026-12-30
+R003,GovInfo Congressional Bills guide,document,https://www.govinfo.gov/help/bills,Exact permitted public file URL only,exact URL route; not live verified for publisher,
+R004,House Document Repository,document,https://docs.house.gov/,Exact permitted public file URL only,exact URL route; not live verified for publisher,
+R005,House Clerk Roll Call Votes,document,https://clerk.house.gov/Votes,Exact permitted public file URL only,exact URL route; not live verified for publisher,
+R006,Senate Roll Call Votes,document,https://www.senate.gov/legislative/votes_new.htm,Exact permitted public file URL only,exact URL route; not live verified for publisher,
+R007,US Code from the Office of the Law Revision Counsel,document,https://uscode.house.gov/browse.html,Exact permitted public file URL only,exact URL route; not live verified for publisher,
+R008,Federal Register,api,https://www.federalregister.gov/,Federal notices and rules by public text,live_smoke_pass,2026-12-30
+R009,Electronic Code of Federal Regulations,api,https://www.ecfr.gov/,Regulatory title metadata inventory,live_smoke_pass,2026-12-30
+R010,Congressional Budget Office cost estimates,document,https://www.cbo.gov/cost-estimates,Exact permitted public file URL only,exact URL route; not live verified for publisher,
+R011,Federal Election Commission (FEC) campaign finance,api_conditional,https://www.fec.gov/data/,Candidate name search,live_smoke_pass,2026-12-30
+R012,FEC individual contributions,api_conditional,https://www.fec.gov/data/receipts/individual-contributions/,Employer aggregates by federal committee and cycle; not private donor profiling,live_smoke_pass,2026-12-30
+R013,FEC independent expenditures,api_conditional,https://www.fec.gov/data/independent-expenditures/,Reported independent spending by federal candidate ID,live_smoke_pass,2026-12-30
+R014,Lobbying Disclosure Act (LDA) reports,api,https://lda.gov/,LD-1/LD-2 public filings by client,live_smoke_pass,2026-12-30
+R015,House Clerk Public Disclosure,document,https://disclosures-clerk.house.gov/,Exact permitted public file URL only,exact URL route; not live verified for publisher,
+R016,Senate Electronic Financial Disclosure,manual,https://efdsearch.senate.gov/search/,Manual acquisition or methodology; no automated access,manual or methodology,
+R017,DOJ Foreign Agents Registration Act (FARA),document,https://www.fara.gov/,Exact permitted public file URL only,exact URL route; not live verified for publisher,
+R018,OCPF Data Center,document,https://www.ocpf.us/Data,Exact permitted public file URL only,exact URL route; not live verified for publisher,
+R019,New York State Board of Elections Public Reporting,document,https://publicreporting.elections.ny.gov/,Exact permitted public file URL only,exact URL route; not live verified for publisher,
+R020,USAspending federal government awards,api,https://api.usaspending.gov/,Federal contract award search; read-only POST,live_smoke_pass,2026-12-30
+R021,SEC EDGAR,api_conditional,https://www.sec.gov/edgar/search/,Issuer filing history by CIK,not live tested; credential/contact required,
+R022,FINRA Data,manual,https://www.finra.org/finra-data,Manual acquisition or methodology; no automated access,manual or methodology,
+R023,Investor.gov professional background search,manual,https://www.investor.gov/introduction-investing/getting-started/working-investment-professional/check-out-your-investment-professional,Manual acquisition or methodology; no automated access,manual or methodology,
+R024,Global Legal Entity Identifier Foundation,api,https://www.gleif.org/en/,LEI records by legal organization name,live_smoke_pass,2026-12-30
+R025,Companies House,api_conditional,https://find-and-update.company-information.service.gov.uk/,UK companies by name,not live tested; credential/contact required,
+R026,OpenCorporates,api_conditional,https://opencorporates.com/,"Company records by name, existing authorized token only",not live tested; credential/contact required,
+R027,HKEXnews,document,https://www.hkexnews.hk/,Exact permitted public file URL only,exact URL route; not live verified for publisher,
+R028,Corporations Canada,document,https://www.ic.gc.ca/app/scr/cc/CorporationsCanada/fdrlCrpSrch.html,Exact permitted public file URL only,exact URL route; not live verified for publisher,
+R029,ProPublica Nonprofit Explorer,api,https://projects.propublica.org/nonprofits/,US nonprofit organizations by name,live_smoke_pass,2026-12-30
+R030,SAM.gov,api_conditional,https://sam.gov/,Public procurement opportunities by title and date range,not live tested; credential/contact required,
+R031,PACER,manual,https://pacer.uscourts.gov/,Manual acquisition or methodology; no automated access,manual or methodology,
+R032,Supreme Court opinions,document,https://www.supremecourt.gov/opinions/opinions.aspx,Exact permitted public file URL only,exact URL route; not live verified for publisher,
+R033,Federal Judicial Center judges directory,document,https://www.fjc.gov/history/judges,Exact permitted public file URL only,exact URL route; not live verified for publisher,
+R034,FTC Cases and Proceedings,document,https://www.ftc.gov/legal-library/browse/cases-proceedings,Exact permitted public file URL only,exact URL route; not live verified for publisher,
+R035,SEC Litigation Releases,document,https://www.sec.gov/enforcement-litigation/litigation-releases,Exact permitted public file URL only,exact URL route; not live verified for publisher,
+R036,Cornell Legal Information Institute,manual,https://www.law.cornell.edu/,Manual acquisition or methodology; no automated access,manual or methodology,
+R037,HUDOC European Court of Human Rights,document,https://www.echr.coe.int/hudoc,Exact permitted public file URL only,exact URL route; not live verified for publisher,
+R038,Court of Justice of the European Union,document,https://curia.europa.eu/,Exact permitted public file URL only,exact URL route; not live verified for publisher,
+R039,High Court of Australia,document,https://www.hcourt.gov.au/,Exact permitted public file URL only,exact URL route; not live verified for publisher,
+R040,Justia,manual,https://www.justia.com/,Manual acquisition or methodology; no automated access,manual or methodology,
+R041,World Bank Open Data,api,https://data.worldbank.org/,Country and indicator by ID,live_smoke_pass,2026-12-30
+R042,IMF Data,document,https://www.imf.org/en/Data,Exact permitted public file URL only,exact URL route; not live verified for publisher,
+R043,UN Comtrade,manual,https://comtradeplus.un.org/,Manual acquisition or methodology; no automated access,manual or methodology,
+R044,WTO trade statistics,document,https://www.wto.org/english/res_e/statis_e/statis_e.htm,Exact permitted public file URL only,exact URL route; not live verified for publisher,
+R045,OECD Data,document,https://www.oecd.org/en/data.html,Exact permitted public file URL only,exact URL route; not live verified for publisher,
+R046,Eurostat,api,https://ec.europa.eu/eurostat/,Exact published dataset and geography,live_smoke_pass,2026-12-30
+R047,Federal Reserve Economic Data,api,https://fred.stlouisfed.org/,Exact economic series CSV,live_smoke_pass,2026-12-30
+R048,Bureau of Labor Statistics,api,https://www.bls.gov/,Exact BLS timeseries ID,live_smoke_pass,2026-12-30
+R049,Bureau of Economic Analysis,document,https://www.bea.gov/,Exact permitted public file URL only,exact URL route; not live verified for publisher,
+R050,Census data explorer,api_conditional,https://data.census.gov/,ACS 5-year population by year and state FIPS,requires a Census key,2026-12-30
+R051,UN documents research guide,document,https://research.un.org/en/docs/,Exact permitted public file URL only,exact URL route; not live verified for publisher,
+R052,United Nations Treaty Collection,document,https://treaties.un.org/,Exact permitted public file URL only,exact URL route; not live verified for publisher,
+R053,EUR-Lex,document,https://eur-lex.europa.eu/,Exact permitted public file URL only,exact URL route; not live verified for publisher,
+R054,EU Transparency Register,document,https://transparency-register.europa.eu/index_en,Exact permitted public file URL only,exact URL route; not live verified for publisher,
+R055,UK Parliament Bills,api,https://bills.parliament.uk/,Public bills by name,live_smoke_pass,2026-12-30
+R056,UK Electoral Commission registers,document,https://search.electoralcommission.org.uk/,Exact permitted public file URL only,exact URL route; not live verified for publisher,
+R057,Parliament of Canada LEGISinfo,document,https://www.parl.ca/legisinfo/en,Exact permitted public file URL only,exact URL route; not live verified for publisher,
+R058,International IDEA Data and Tools,document,https://www.idea.int/data-tools/,Exact permitted public file URL only,exact URL route; not live verified for publisher,
+R059,OFAC Sanctions List Search,document,https://sanctionssearch.ofac.treas.gov/,Exact permitted public file URL only,exact URL route; not live verified for publisher,
+R060,UN Security Council Consolidated List,document,https://main.un.org/securitycouncil/en/content/un-sc-consolidated-list,Exact permitted public file URL only,exact URL route; not live verified for publisher,
+R061,ACLED,manual,https://acleddata.com/,Manual acquisition or methodology; no automated access,manual or methodology,
+R062,Uppsala Conflict Data Program,document,https://ucdp.uu.se/,Exact permitted public file URL only,exact URL route; not live verified for publisher,
+R063,ReliefWeb,api_conditional,https://reliefweb.int/,Public humanitarian reports by term,not live tested; credential/contact required,
+R064,UNHCR Refugee Data Finder,document,https://www.unhcr.org/refugee-statistics/,Exact permitted public file URL only,exact URL route; not live verified for publisher,
+R065,SIPRI Arms Transfers Database,document,https://www.sipri.org/databases/armstransfers,Exact permitted public file URL only,exact URL route; not live verified for publisher,
+R066,International Atomic Energy Agency news,document,https://www.iaea.org/newscenter,Exact permitted public file URL only,exact URL route; not live verified for publisher,
+R067,USGS EarthExplorer,document,https://earthexplorer.usgs.gov/,Exact permitted public file URL only,exact URL route; not live verified for publisher,
+R068,OpenStreetMap,manual,https://www.openstreetmap.org/,Manual acquisition or methodology; no automated access,manual or methodology,
+R069,NOAA National Centers for Environmental Information,api,https://www.ncei.noaa.gov/,Public station daily summaries by station and date,live_smoke_pass,2026-12-30
+R070,NASA Earth Observatory,document,https://earthobservatory.nasa.gov/,Exact permitted public file URL only,exact URL route; not live verified for publisher,
+R071,Crossref Metadata Search,api,https://search.crossref.org/,Research metadata by bibliographic term,live_smoke_pass,2026-12-30
+R072,OpenAlex,api_conditional,https://openalex.org/,Research metadata by public term,not live tested; credential/contact required,
+R073,PubMed,api,https://pubmed.ncbi.nlm.nih.gov/,Biomedical citations by query,live_smoke_pass,2026-12-30
+R074,ClinicalTrials.gov,api,https://clinicaltrials.gov/,Public trial registry by research term,live_smoke_pass,2026-12-30
+R075,arXiv,api,https://arxiv.org/,Research preprint metadata by term,live_smoke_pass,2026-12-30
+R076,USPTO Patent Public Search,document,https://www.uspto.gov/patents/search/patent-public-search,Exact permitted public file URL only,exact URL route; not live verified for publisher,
+R077,WIPO PATENTSCOPE,document,https://www.wipo.int/en/web/patentscope,Exact permitted public file URL only,exact URL route; not live verified for publisher,
+R078,NIST Publications,document,https://www.nist.gov/publications,Exact permitted public file URL only,exact URL route; not live verified for publisher,
+R079,RFC Editor,api,https://www.rfc-editor.org/,Exact RFC document number,live_smoke_pass,2026-12-30
+R080,GitHub public repositories,api,https://github.com/,Exact public project metadata,live_smoke_pass,2026-12-30
+R081,Library of Congress,api,https://www.loc.gov/,Public library collection metadata,request failed,2026-12-30
+R082,National Archives US government records,document,https://www.archives.gov/research/,Exact permitted public file URL only,exact URL route; not live verified for publisher,
+R083,Internet Archive Wayback Machine,api,https://web.archive.org/,"Existing public capture availability, never a new capture",HTTP 502,2026-12-30
+R084,FOIA.gov,document,https://www.foia.gov/,Exact permitted public file URL only,exact URL route; not live verified for publisher,
+R085,Europeana,api_conditional,https://www.europeana.eu/en,Public cultural heritage metadata by query,not live tested; credential/contact required,
+R086,X advanced search guide,manual,https://help.x.com/en/using-x/x-advanced-search,Manual acquisition or methodology; no automated access,manual or methodology,
+R087,Reddit Search,manual,https://www.reddit.com/search/,Manual acquisition or methodology; no automated access,manual or methodology,
+R088,Bluesky search guide,manual,https://bsky.social/about/blog/05-31-2024-search,Manual acquisition or methodology; no automated access,manual or methodology,
+R089,YouTube search filters guide,manual,https://support.google.com/youtube/answer/111997,Manual acquisition or methodology; no automated access,manual or methodology,
+R090,Google Ads Transparency Center,manual,https://adstransparency.google.com/,Manual acquisition or methodology; no automated access,manual or methodology,
+R091,Reuters Fact Check,manual,https://www.reuters.com/fact-check/,Manual acquisition or methodology; no automated access,manual or methodology,
+R092,AFP Fact Check,manual,https://factcheck.afp.com/,Manual acquisition or methodology; no automated access,manual or methodology,
+R093,FactCheck.org,manual,https://www.factcheck.org/,Manual acquisition or methodology; no automated access,manual or methodology,
+R094,Bellingcat,method_or_tool,https://www.bellingcat.com/,Manual acquisition or methodology; no automated access,manual or methodology,
+R095,International Consortium of Investigative Journalists,manual,https://www.icij.org/,Manual acquisition or methodology; no automated access,manual or methodology,
+R096,Organized Crime and Corruption Reporting Project,manual,https://www.occrp.org/en,Manual acquisition or methodology; no automated access,manual or methodology,
+R097,ProPublica,manual,https://www.propublica.org/,Manual acquisition or methodology; no automated access,manual or methodology,
+R098,GDELT Project,manual,https://www.gdeltproject.org/,Manual acquisition or methodology; no automated access,manual or methodology,
+R099,Content Authenticity Initiative,method_or_tool,https://contentauthenticity.org/,Manual acquisition or methodology; no automated access,manual or methodology,
+R100,Verification Handbook,method_or_tool,https://verificationhandbook.com/,Manual acquisition or methodology; no automated access,manual or methodology,
+R101,CourtListener,api_conditional,https://www.courtlistener.com/,Public case-law opinions by term; authorized read token,not live tested; credential/contact required,
+R102,OpenCorporates,api_conditional,https://opencorporates.com/,"Company records by name, existing authorized token only",not live tested; credential/contact required,
+R103,GLEIF,api,https://www.gleif.org/,LEI records by legal organization name,live_smoke_pass,2026-12-30
+R104,Open Ownership Register,manual,https://register.openownership.org/,Manual acquisition or methodology; no automated access,manual or methodology,
+R105,Internet Archive CDX index,api,https://web.archive.org/,"Existing public capture availability, never a new capture",HTTP 502,2026-12-30
+R106,Common Crawl,api,https://commoncrawl.org/,"Existing exact URL capture index, no crawl submission",request failed,2026-12-30
+R107,ExifTool,method_or_tool,https://exiftool.org/,Manual acquisition or methodology; no automated access,manual or methodology,
+R108,Tesseract,method_or_tool,https://github.com/tesseract-ocr/tesseract,Manual acquisition or methodology; no automated access,manual or methodology,
+R109,FFmpeg,method_or_tool,https://ffmpeg.org/,Manual acquisition or methodology; no automated access,manual or methodology,
+R110,C2PA,method_or_tool,https://c2pa.org/,Manual acquisition or methodology; no automated access,manual or methodology,
+R111,Apache Tika,method_or_tool,https://tika.apache.org/,Manual acquisition or methodology; no automated access,manual or methodology,
+R112,QGIS,method_or_tool,https://qgis.org/,Manual acquisition or methodology; no automated access,manual or methodology,
+R113,Copernicus Browser,document,https://browser.dataspace.copernicus.eu/,Exact permitted public file URL only,exact URL route; not live verified for publisher,
+R114,USGS Landsat,document,https://www.usgs.gov/landsat-missions,Exact permitted public file URL only,exact URL route; not live verified for publisher,
+R115,ICANN Lookup,manual,https://lookup.icann.org/,Manual acquisition or methodology; no automated access,manual or methodology,
+R116,Certificate Transparency,method_or_tool,https://certificate.transparency.dev/,Manual acquisition or methodology; no automated access,manual or methodology,
+R117,NIST National Vulnerability Database,api,https://nvd.nist.gov/,Exact public vulnerability advisory by CVE,live_smoke_pass,2026-12-30
+R118,CISA Known Exploited Vulnerabilities,api,https://www.cisa.gov/known-exploited-vulnerabilities-catalog,Published vulnerability advisory dataset,live_smoke_pass,2026-12-30
+R119,USAspending,api,https://www.usaspending.gov/,Federal contract award search; read-only POST,live_smoke_pass,2026-12-30
+R120,Regulations.gov,api_conditional,https://www.regulations.gov/,Public rulemaking docket document search,live_smoke_pass,2026-12-30
+R121,CIA (Central Intelligence Agency) FOIA Reading Room and historical publications,document,https://www.cia.gov/readingroom/,One CIA PDF URL (Reading Room or Center for the Study of Intelligence) or CIA-RDP file ID. Search manually. No automated searches or FOIA submissions.,CSI PDF passed. Both Reading Room tests returned HTTP 302.,2026-12-30
+R122,4chan public thread,api,https://www.4chan.org/,Single public thread as board:number. Text and metadata only. No media fetch.,synthetic only,2026-12-30
+R123,Mastodon public status history,api,https://mastodon.social/,One public status ID on mastodon.social,synthetic only,2026-12-30
+R124,Bluesky public thread,api,https://bsky.app/,Public AT post URI with a did:plc repository. Bounded context.,synthetic only,2026-12-30
+R125,Instagram public posts,manual,https://www.instagram.com/,Manual acquisition or methodology; no automated access,manual import,2026-12-30
+R126,Facebook public pages,manual,https://www.facebook.com/,Manual acquisition or methodology; no automated access,manual import,2026-12-30
+R127,Threads public posts,manual,https://www.threads.com/,Manual acquisition or methodology; no automated access,manual import,2026-12-30
+R128,TikTok public posts,manual,https://www.tiktok.com/,Manual acquisition or methodology; no automated access,manual import,2026-12-30
+R129,Public forum interchange,manual,https://schema.org/DiscussionForumPosting,Manual acquisition or methodology; no automated access,manual import,2026-12-30
+R130,Hacker News,api,https://news.ycombinator.com/,Search Hacker News stories by date via Algolia.,synthetic only,2026-12-30
+R131,Bluesky public search and quotes,api,https://public.api.bsky.app/,Search recent public Bluesky posts. Access may be denied. First page only.,synthetic only,2026-12-30

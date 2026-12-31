@@ -1,0 +1,14 @@
+node_modules/
+.env*
+.npmrc
+*.log
+*.tgz
+*.bak
+*.blume
+*.blumeevidence
+*.sqlite*
+*.db
+__pycache__/
+.venv/
+*.pyc
+.DS_Store
